@@ -1,0 +1,7 @@
+src/config.py
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.DS_Store
+.vscode/
